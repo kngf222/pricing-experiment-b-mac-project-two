@@ -1,0 +1,11 @@
+{
+  "tool:pe-b-say-where-i-ran-in-project-two": [
+    {
+      "package": "say-where-i-ran-in-project-two",
+      "paths": [
+        "run.mjs"
+      ],
+      "at": "/opt/say-where-i-ran-in-project-two"
+    }
+  ]
+}
